@@ -1,0 +1,21 @@
+{
+  "backend/main.mo": "Empty Motoko actor file serving as a placeholder for backend logic.",
+  "feature_evidence.json": "Feature evidence report documenting six implemented features (homepage, services, about, contact, design system, responsive design) with associated files, components, and test IDs.",
+  "frontend-file-summaries.txt": "JSON-formatted summaries of all frontend source files describing their purpose and functionality.",
+  "frontend/index.css": "Tailwind CSS configuration with custom OKLCH color variables for light and dark themes, defining design tokens for a sophisticated family business aesthetic.",
+  "frontend/index.html": "HTML entry point with root div and module script reference to main.tsx.",
+  "frontend/src/App.tsx": "Main React application component that assembles and renders all page sections (Navigation, Hero, CompanyOverview, Services, About, Contact, Footer) in sequence.",
+  "frontend/src/components/About.tsx": "About section component displaying company story with inspirational quote, placeholder for family photo, and four core values cards (Integrity, Excellence, Community, Innovation).",
+  "frontend/src/components/CompanyOverview.tsx": "Company overview section with welcome message and four highlight cards featuring icons for Quality First, Family Values, Personal Touch, and Proven Results.",
+  "frontend/src/components/Contact.tsx": "Contact section with business information cards (phone, email, address), business hours display, and functional contact form with validation and success feedback handling.",
+  "frontend/src/components/Footer.tsx": "Footer component with company logo and info, quick navigation links, contact details, copyright notice, and caffeine.ai attribution with UTM parameters.",
+  "frontend/src/components/Hero.tsx": "Hero section component with background image, headline, description, and two CTA buttons that scroll to contact and about sections. Includes decorative SVG wave at bottom.",
+  "frontend/src/components/Navigation.tsx": "Fixed navigation bar with logo, desktop/mobile menu, and smooth scroll functionality to page sections. Changes background on scroll and includes mobile hamburger menu.",
+  "frontend/src/components/Services.tsx": "Services section displaying six service cards in a responsive grid, each with an icon, title, and description. Uses lucide-react icons and shadcn/ui Card components.",
+  "frontend/src/hooks/useActor.ts": "React hook that creates and manages an ICP backend actor using React Query, handling both authenticated and anonymous actors. Invalidates dependent queries when actor changes.",
+  "frontend/src/hooks/useInternetIdentity.ts": "React context provider and hook for Internet Identity authentication, managing login state, identity storage, and AuthClient lifecycle with configurable options.",
+  "frontend/src/index.css": "Global styles with Tailwind directives, custom CSS variables for OKLCH color system (light/dark themes), and font imports for Playfair Display and Inter.",
+  "frontend/src/main.tsx": "Application entry point that renders the root component wrapped in QueryClientProvider and InternetIdentityProvider for state management and authentication.",
+  "frontend/tailwind.config.js": "Tailwind configuration extending theme with custom colors using OKLCH, typography settings, animations (accordion, fade-in), elegant shadows, and container queries plugin.",
+  "project_state.json": "Project configuration for a React-based family business website prototype with Tailwind CSS, tracking 6 implemented features including homepage, services, about, contact sections, premium design system, and responsive layout. Requires hero background and logo placeholder images."
+}

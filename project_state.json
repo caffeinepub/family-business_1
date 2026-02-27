@@ -1,0 +1,74 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "Professional prototype website for a family business using React and Tailwind CSS",
+  "architectural_notes": [
+    "React-based web application",
+    "Tailwind CSS for styling"
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Professional hero background image with warm, trustworthy aesthetic suitable for family business (hero-bg.dim_1920x1080.png)\n- Placeholder company logo with elegant, timeless design (logo.dim_200x200.png)",
+  "existing_features": [
+    {
+      "id": "feature-create-a-professional-homepage-with-hero-section-company-overview-and-clear-navigation",
+      "title": "Create a professional homepage with hero section, company overview, and clear navigation",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-services-or-products-section-showcasing-what-the-business-offers",
+      "title": "Implement services or products section showcasing what the business offers",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-about-section-highlighting-the-family-business-story-and-values",
+      "title": "Add about section highlighting the family business story and values",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-include-contact-section-with-business-information-and-inquiry-form",
+      "title": "Include contact section with business information and inquiry form",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-sophisticated-premium-visual-design-system-with-elegant-typography-refined-color-palette-and-polished-layout-that-conveys-professionalism-and-trust-appropriate-for-a-family-business",
+      "title": "Apply a sophisticated, premium visual design system with elegant typography, refined color palette, and polished layout that conveys professionalism and trust appropriate for a family business",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-ensure-fully-responsive-design-that-works-seamlessly-across-desktop-tablet-and-mobile-devices",
+      "title": "Ensure fully responsive design that works seamlessly across desktop, tablet, and mobile devices",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Create professional prototype website for family business",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Family Business",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

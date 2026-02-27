@@ -1,0 +1,118 @@
+{
+  "kind": "build_request",
+  "title": "Create professional prototype website for family business",
+  "projectName": "Family Business",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create a professional homepage with hero section, company overview, and clear navigation",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Homepage includes a prominent hero section with compelling headline",
+        "Navigation menu is clearly visible and accessible",
+        "Company overview section provides business introduction",
+        "Layout is clean and professional"
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Implement services or products section showcasing what the business offers",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Services/products are displayed in an organized grid or list format",
+        "Each service/product has a title and description placeholder",
+        "Visual hierarchy makes offerings easy to scan"
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Add about section highlighting the family business story and values",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ]
+      },
+      "acceptanceCriteria": [
+        "About section includes space for company history or family story",
+        "Section emphasizes the family business aspect",
+        "Layout allows for team or founder information"
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Include contact section with business information and inquiry form",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Contact form includes fields for name, email, and message",
+        "Business contact information placeholders are visible",
+        "Form has clear call-to-action button",
+        "Layout is user-friendly and accessible"
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Apply a sophisticated, premium visual design system with elegant typography, refined color palette, and polished layout that conveys professionalism and trust appropriate for a family business",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Visual design feels cohesive and premium throughout all sections",
+        "Typography hierarchy is clear and elegant",
+        "Color palette conveys professionalism and trust",
+        "Layout spacing and proportions feel polished",
+        "Design is distinct and memorable while remaining appropriate for a business context"
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Ensure fully responsive design that works seamlessly across desktop, tablet, and mobile devices",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Layout adapts gracefully to different screen sizes",
+        "Navigation is mobile-friendly",
+        "Content remains readable and accessible on all devices",
+        "Images and sections scale appropriately"
+      ]
+    }
+  ],
+  "constraints": [],
+  "nonGoals": [
+    "Backend functionality or data persistence",
+    "User authentication or login system",
+    "E-commerce or payment processing",
+    "Real-time features or dynamic content updates",
+    "Content management system integration"
+  ],
+  "imageRequirements": {
+    "required": [
+      "Professional hero background image with warm, trustworthy aesthetic suitable for family business (hero-bg.dim_1920x1080.png)",
+      "Placeholder company logo with elegant, timeless design (logo.dim_200x200.png)"
+    ],
+    "edits": []
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "frontend/src/index.css": "Global styles with custom OKLCH color system featuring warm burgundy and gold palette, Playfair Display and Inter fonts, and elegant design tokens for a sophisticated family business aesthetic.",
+  "frontend/tailwind.config.js": "Extended Tailwind configuration with custom color palette, serif/sans font families, elegant shadow utilities, and fade-in animation for polished visual effects.",
+  "frontend/src/App.tsx": "Main application component that renders the complete single-page website structure with navigation, hero, overview, services, about, contact sections, and footer.",
+  "frontend/src/components/Navigation.tsx": "Responsive navigation bar with logo, smooth scroll navigation, mobile hamburger menu, and scroll-based background blur effect.",
+  "frontend/src/components/Hero.tsx": "Full-screen hero section with background image overlay, compelling headline, call-to-action buttons, and decorative wave SVG transition.",
+  "frontend/src/components/CompanyOverview.tsx": "Company introduction section featuring four highlight cards with icons showcasing quality, family values, personal touch, and proven results.",
+  "frontend/src/components/Services.tsx": "Services showcase section displaying six service cards in a responsive grid with icons, titles, and descriptions.",
+  "frontend/src/components/About.tsx": "About section with company story, inspirational quote, placeholder for family photo, and four core values cards.",
+  "frontend/src/components/Contact.tsx": "Contact section with business information cards, hours, and functional contact form with validation and success feedback.",
+  "frontend/src/components/Footer.tsx": "Footer component with company info, quick links, contact details, and attribution including caffeine.ai link with UTM parameters."
+}
